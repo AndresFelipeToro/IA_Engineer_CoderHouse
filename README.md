@@ -28,19 +28,21 @@ Un programa en Python que le hace la misma pregunta ("¿Qué es la entropía?") 
 ### Requisitos
 
 - Python **3.12** (como mínimo 3.11, porque se usa `asyncio.timeout`)
-- Paquetes: `openai`, `anthropic`, `pydantic`, `pydantic-settings`
+- Dependencias con versión fija en [`requirements.txt`](IA-Engineer-Pre-entrega-1/requirements.txt)
 
-### Cómo correrlo
+### Cómo correrlo (resumen)
 
 ```powershell
 cd IA-Engineer-Pre-entrega-1
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
-pip install openai anthropic pydantic pydantic-settings
+pip install -r requirements.txt
 
 copy .env.example .env   # y completar las keys si se usa openai o anthropic
 python main.py
 ```
+
+Guía completa paso a paso (entorno, dependencias, variables y ejecución): [IA-Engineer-Pre-entrega-1/README.md](IA-Engineer-Pre-entrega-1/README.md).
 
 ### Configuración (`.env`)
 
